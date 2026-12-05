@@ -1,0 +1,1 @@
+DEMO FIXTURE - NOT A REAL SECURITY PAGE. Northwind Cloud security overview. All customer data is encrypted at rest. All customer data is encrypted in transit. We never sell customer data. We hold an independent SOC 2 audit report. This controlled fixture exists only to test Claim Parity.

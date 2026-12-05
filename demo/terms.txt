@@ -1,0 +1,1 @@
+DEMO FIXTURE - NOT REAL TERMS. Northwind Cloud terms of service. Customer data is encrypted in transit. We may sell aggregated customer data to partners. The service is provided as is without any uptime guarantee. Fixture for consensus testing only.
